@@ -42,8 +42,8 @@ All data is public and is downloaded when the notebooks run.
 
 ## Limitations
 
-- **Sample alignment in notebooks 5, 6 and 7.** In the models that predict eye pressure or PECAM, the expression rows and the measurements are not in the same sample order. Scores and gene rankings from those models should not be interpreted until this is fixed and the notebooks are rerun.
-- **Very small samples.** Models train on 7 to 12 mice with hundreds to thousands of genes as features and are tested on 3 to 5, so perfect training scores reflect overfitting.
+- **Notebooks 5, 6 and 7 need a rerun.** An earlier version paired gene expression with eye pressure and PECAM measurements in different mouse orders. The code is fixed, and the affected outputs and answers were cleared until the notebooks are run again.
+- **Very small samples.** Models train on 7 to 12 mice with hundreds to thousands of genes as features and are tested on 3 to 5, so overfitting is expected and test scores are very uncertain.
 - **Cells without saved output.** Some plots in notebook 2 and the Enrichr pathway cells in notebook 8 have no saved results.
 
 ## Running the notebooks

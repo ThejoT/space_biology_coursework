@@ -54,7 +54,7 @@ All data is public and is downloaded when the notebooks run.
 - **Notebooks 5, 6 and 7 need a rerun.** An earlier version paired gene expression with eye pressure and PECAM measurements in different mouse orders. The code is fixed, and the affected outputs and answers were cleared until the notebooks are run again.
 - **Very small samples in notebooks 5 to 7.** Models that predict eye measurements train on 7 to 12 mice with hundreds to thousands of genes as features and are tested on 3 to 5, so overfitting is expected and test scores are very uncertain.
 - **Capstone accuracy may be optimistic.** Images from the same well can appear in both training and test data, and the radiation labels include unirradiated (0 Gy) images. Some of the signal could come from differences between plates instead of DNA damage.
-- **Three capstone plots are unreliable.** The Grad-CAM example uses an untrained copy of the CNN, the CNN error plot highlights the wrong points, and the image size histograms can assign sizes to the wrong radiation type.
+- **Parts of the capstone need a rerun.** The code for the image size histograms, the CNN error plot and Grad-CAM was corrected, and their old outputs were cleared. A new check that tests the SVM on unseen plates and on 0 Gy images hasn't been run yet.
 - **Cells without saved output.** Some plots in notebook 2, the Enrichr pathway cells in notebook 8 and the first t-SNE plot in notebook 9 have no saved results.
 
 ## Running the notebooks
